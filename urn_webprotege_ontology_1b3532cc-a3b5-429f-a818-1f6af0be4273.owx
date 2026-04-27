@@ -1,0 +1,662 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="urn:webprotege:ontology:1b3532cc-a3b5-429f-a818-1f6af0be4273"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="urn:webprotege:ontology:1b3532cc-a3b5-429f-a818-1f6af0be4273">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8AE9mb674N0Cyihn7kXjQ8"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8EbxrzfHpZr7JmHyZJySG5"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8WRMBepFZPQ1i3qvsGhpUf"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RBZp9Qj1K8GZ9RIVQqiEM5f"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCefhWPpT5G0pOUAYsbI2uq"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RT3xZa8VBPWDYvdMVI6R35"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RphVboMdcuUYOCNOmkXF7q"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8PEF56eeeteJGWl2BOApK3"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBTlNr79mmUBtqf5dfJLnsR"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://webprotege.stanford.edu/R7SHE7jUXTcPDvG1OcbvMAH"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://webprotege.stanford.edu/R9lfP0cfosmkNgfMak9Db4k"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://webprotege.stanford.edu/RBx2QKDH2IfaYJD4hvm2bvK"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCStwUOZiAI4sID2mXNJlF7"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCXAUPFCvxNf1iS0XWi7I1q"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R7afJDg56Ym9chaCIjtRvRj"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R7fWm04wlgginON30NrFm6p"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R7hCJkdMT3RzCd8WP38ktEU"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8UYSxt9MZI3Oe92Ukmz3rh"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8Vac9fvecBBSgoYHEsi0Oz"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8iroXF9WAlSwni0OSXsmAT"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8jhPUuM6SlEdeIouD1yebK"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8wU3MMIRSmpsAKSTsAHrrJ"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R90gFAyW6kL5Uw9T6yIBQax"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBHRWzqj9KmkJVS7gLjjDqO"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBWX1mxRZLtp0pIgpFJtlTd"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBX0v5HGv4wf10tg7TfVOy7"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBsp9QLGIhOo1PmIGJTJeRu"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RCF82QYo5eY615DjEzN5tkP"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RTjpjOTLvajGSutmABj02W"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RWazfu6V8BNg2r13cjeKWY"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RWq7DO2yjN62WQpswvuXuV"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RjCqWwx3URFPGKkSfCULFR"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/Rm1Vx0eFlVzEWnEtXe87p1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RncSwbroA3aMW0OJCduJzP"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RoROPGBcYDRobNCJ9rIWLm"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://webprotege.stanford.edu/RFN3tRgr0jUfER1a0Tjxsp"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8AE9mb674N0Cyihn7kXjQ8"/>
+        <Class IRI="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8EbxrzfHpZr7JmHyZJySG5"/>
+        <Class IRI="http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8WRMBepFZPQ1i3qvsGhpUf"/>
+        <Class IRI="http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <Class IRI="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBZp9Qj1K8GZ9RIVQqiEM5f"/>
+        <Class IRI="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <Class IRI="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCefhWPpT5G0pOUAYsbI2uq"/>
+        <Class IRI="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1"/>
+        <Class IRI="http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH"/>
+        <Class IRI="http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RT3xZa8VBPWDYvdMVI6R35"/>
+        <Class IRI="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+        <Class IRI="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RphVboMdcuUYOCNOmkXF7q"/>
+        <Class IRI="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R7afJDg56Ym9chaCIjtRvRj"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R7fWm04wlgginON30NrFm6p"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R7hCJkdMT3RzCd8WP38ktEU"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8UYSxt9MZI3Oe92Ukmz3rh"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8Vac9fvecBBSgoYHEsi0Oz"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8iroXF9WAlSwni0OSXsmAT"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8jhPUuM6SlEdeIouD1yebK"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8wU3MMIRSmpsAKSTsAHrrJ"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R90gFAyW6kL5Uw9T6yIBQax"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBHRWzqj9KmkJVS7gLjjDqO"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBWX1mxRZLtp0pIgpFJtlTd"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBX0v5HGv4wf10tg7TfVOy7"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBsp9QLGIhOo1PmIGJTJeRu"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RCF82QYo5eY615DjEzN5tkP"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RTjpjOTLvajGSutmABj02W"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RWazfu6V8BNg2r13cjeKWY"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RWq7DO2yjN62WQpswvuXuV"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RjCqWwx3URFPGKkSfCULFR"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/Rm1Vx0eFlVzEWnEtXe87p1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RncSwbroA3aMW0OJCduJzP"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RoROPGBcYDRobNCJ9rIWLm"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R7fWm04wlgginON30NrFm6p"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R8jhPUuM6SlEdeIouD1yebK"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB"/>
+    </ObjectPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8PEF56eeeteJGWl2BOApK3"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBTlNr79mmUBtqf5dfJLnsR"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8PEF56eeeteJGWl2BOApK3"/>
+        <Class IRI="http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBTlNr79mmUBtqf5dfJLnsR"/>
+        <Class IRI="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6"/>
+        <Class IRI="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8PEF56eeeteJGWl2BOApK3"/>
+        <Class IRI="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBTlNr79mmUBtqf5dfJLnsR"/>
+        <Class IRI="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6"/>
+        <Class IRI="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://webprotege.stanford.edu/R7SHE7jUXTcPDvG1OcbvMAH"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://webprotege.stanford.edu/R9lfP0cfosmkNgfMak9Db4k"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://webprotege.stanford.edu/RBx2QKDH2IfaYJD4hvm2bvK"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCStwUOZiAI4sID2mXNJlF7"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCXAUPFCvxNf1iS0XWi7I1q"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://webprotege.stanford.edu/R7SHE7jUXTcPDvG1OcbvMAH"/>
+        <Class IRI="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://webprotege.stanford.edu/R9lfP0cfosmkNgfMak9Db4k"/>
+        <Class IRI="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://webprotege.stanford.edu/RBx2QKDH2IfaYJD4hvm2bvK"/>
+        <Class IRI="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCStwUOZiAI4sID2mXNJlF7"/>
+        <Class IRI="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCXAUPFCvxNf1iS0XWi7I1q"/>
+        <Class IRI="http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://webprotege.stanford.edu/R7SHE7jUXTcPDvG1OcbvMAH"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://webprotege.stanford.edu/R9lfP0cfosmkNgfMak9Db4k"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://webprotege.stanford.edu/RBx2QKDH2IfaYJD4hvm2bvK"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCStwUOZiAI4sID2mXNJlF7"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCXAUPFCvxNf1iS0XWi7I1q"/>
+        <Datatype abbreviatedIRI="xsd:float"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7SHE7jUXTcPDvG1OcbvMAH</IRI>
+        <Literal xml:lang="tr">kapasite</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG</IRI>
+        <Literal xml:lang="tr">mekan</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7afJDg56Ym9chaCIjtRvRj</IRI>
+        <Literal xml:lang="tr">CasinoDuLiban</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7fWm04wlgginON30NrFm6p</IRI>
+        <Literal xml:lang="tr">Bellagio</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7hCJkdMT3RzCd8WP38ktEU</IRI>
+        <Literal xml:lang="tr">CasinoCentral</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8AE9mb674N0Cyihn7kXjQ8</IRI>
+        <Literal xml:lang="tr">KartOyunu</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8EbxrzfHpZr7JmHyZJySG5</IRI>
+        <Literal xml:lang="tr">GuvenlikCihazi</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8PEF56eeeteJGWl2BOApK3</IRI>
+        <Literal xml:lang="tr">oynar</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8UYSxt9MZI3Oe92Ukmz3rh</IRI>
+        <Literal xml:lang="tr">CasinoBadenBaden</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8Vac9fvecBBSgoYHEsi0Oz</IRI>
+        <Literal xml:lang="tr">MarinaBaySands</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8WRMBepFZPQ1i3qvsGhpUf</IRI>
+        <Literal xml:lang="tr">OyunAleti</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8iroXF9WAlSwni0OSXsmAT</IRI>
+        <Literal xml:lang="tr">GuneyAmerika</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8jhPUuM6SlEdeIouD1yebK</IRI>
+        <Literal xml:lang="tr">TheVenetianMacao</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8wU3MMIRSmpsAKSTsAHrrJ</IRI>
+        <Literal xml:lang="tr">OrtaDogu</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R90gFAyW6kL5Uw9T6yIBQax</IRI>
+        <Literal xml:lang="tr">SunMonticello</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr</IRI>
+        <Literal xml:lang="tr">ABD</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM</IRI>
+        <Literal xml:lang="tr">CografiKonum</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg</IRI>
+        <Literal xml:lang="tr">ekipman</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9lfP0cfosmkNgfMak9Db4k</IRI>
+        <Literal xml:lang="tr">kurulusYili</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh</IRI>
+        <Literal xml:lang="tr">TarihiMekan</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBHRWzqj9KmkJVS7gLjjDqO</IRI>
+        <Literal xml:lang="tr">Avrupa</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBTlNr79mmUBtqf5dfJLnsR</IRI>
+        <Literal xml:lang="tr">bulunur</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBWX1mxRZLtp0pIgpFJtlTd</IRI>
+        <Literal xml:lang="tr">GoldenNugget</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBX0v5HGv4wf10tg7TfVOy7</IRI>
+        <Literal xml:lang="tr">CasinoDeSpa</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBZp9Qj1K8GZ9RIVQqiEM5f</IRI>
+        <Literal xml:lang="tr">ModernMekan</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBsp9QLGIhOo1PmIGJTJeRu</IRI>
+        <Literal xml:lang="tr">KurhausOfWiesbaden</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBx2QKDH2IfaYJD4hvm2bvK</IRI>
+        <Literal xml:lang="tr">yasSiniri</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD</IRI>
+        <Literal xml:lang="tr">oyun</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCF82QYo5eY615DjEzN5tkP</IRI>
+        <Literal xml:lang="tr">Asya</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u</IRI>
+        <Literal xml:lang="tr">Kıta</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCStwUOZiAI4sID2mXNJlF7</IRI>
+        <Literal xml:lang="tr">tarihce</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCXAUPFCvxNf1iS0XWi7I1q</IRI>
+        <Literal xml:lang="tr">calisanMaasi</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCefhWPpT5G0pOUAYsbI2uq</IRI>
+        <Literal xml:lang="tr">Sehir</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB</IRI>
+        <Literal xml:lang="tr">Çin</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1</IRI>
+        <Literal xml:lang="tr">Calisan</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH</IRI>
+        <Literal xml:lang="tr">Musteri</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RFN3tRgr0jUfER1a0Tjxsp</IRI>
+        <Literal xml:lang="tr">yerAlir</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6</IRI>
+        <Literal xml:lang="tr">yerAlir</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RT3xZa8VBPWDYvdMVI6R35</IRI>
+        <Literal xml:lang="tr">MasaOyunu</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RTjpjOTLvajGSutmABj02W</IRI>
+        <Literal xml:lang="tr">CasinoDeMonteCarlo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://webprotege.stanford.edu/RFN3tRgr0jUfER1a0Tjxsp"/>
+        <IRI>http://webprotege.stanford.edu/RWazfu6V8BNg2r13cjeKWY</IRI>
+        <Literal>Italya</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RWazfu6V8BNg2r13cjeKWY</IRI>
+        <Literal xml:lang="tr">CasinoDiVenezia</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RWq7DO2yjN62WQpswvuXuV</IRI>
+        <Literal xml:lang="tr">Arjantin</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S</IRI>
+        <Literal xml:lang="tr">Ulke</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG</IRI>
+        <Literal xml:lang="tr">kişi</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RjCqWwx3URFPGKkSfCULFR</IRI>
+        <Literal xml:lang="tr">Italya</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/Rm1Vx0eFlVzEWnEtXe87p1</IRI>
+        <Literal xml:lang="tr">Lübnan</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RncSwbroA3aMW0OJCduJzP</IRI>
+        <Literal xml:lang="tr">KuzeyAmerika</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RoROPGBcYDRobNCJ9rIWLm</IRI>
+        <Literal xml:lang="tr">Crockfords</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RphVboMdcuUYOCNOmkXF7q</IRI>
+        <Literal xml:lang="tr">MakineOyunu</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+

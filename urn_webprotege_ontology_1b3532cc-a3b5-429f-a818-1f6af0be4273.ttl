@@ -1,0 +1,338 @@
+@prefix : <urn:webprotege:ontology:1b3532cc-a3b5-429f-a818-1f6af0be4273#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <urn:webprotege:ontology:1b3532cc-a3b5-429f-a818-1f6af0be4273> .
+
+<urn:webprotege:ontology:1b3532cc-a3b5-429f-a818-1f6af0be4273> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://webprotege.stanford.edu/RFN3tRgr0jUfER1a0Tjxsp
+<http://webprotege.stanford.edu/RFN3tRgr0jUfER1a0Tjxsp> rdf:type owl:AnnotationProperty ;
+                                                        rdfs:label "yerAlir"@tr .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://webprotege.stanford.edu/R8PEF56eeeteJGWl2BOApK3
+<http://webprotege.stanford.edu/R8PEF56eeeteJGWl2BOApK3> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD> ;
+                                                         rdfs:label "oynar"@tr .
+
+
+###  http://webprotege.stanford.edu/RBTlNr79mmUBtqf5dfJLnsR
+<http://webprotege.stanford.edu/RBTlNr79mmUBtqf5dfJLnsR> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG> ;
+                                                         rdfs:label "bulunur"@tr .
+
+
+###  http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6
+<http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6> rdf:type owl:ObjectProperty ;
+                                                        rdfs:subPropertyOf owl:topObjectProperty ;
+                                                        rdfs:domain <http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG> ;
+                                                        rdfs:range <http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM> ;
+                                                        rdfs:label "yerAlir"@tr .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://webprotege.stanford.edu/R7SHE7jUXTcPDvG1OcbvMAH
+<http://webprotege.stanford.edu/R7SHE7jUXTcPDvG1OcbvMAH> rdf:type owl:DatatypeProperty ;
+                                                         rdfs:subPropertyOf owl:topDataProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG> ;
+                                                         rdfs:range xsd:integer ;
+                                                         rdfs:label "kapasite"@tr .
+
+
+###  http://webprotege.stanford.edu/R9lfP0cfosmkNgfMak9Db4k
+<http://webprotege.stanford.edu/R9lfP0cfosmkNgfMak9Db4k> rdf:type owl:DatatypeProperty ;
+                                                         rdfs:subPropertyOf owl:topDataProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG> ;
+                                                         rdfs:range xsd:integer ;
+                                                         rdfs:label "kurulusYili"@tr .
+
+
+###  http://webprotege.stanford.edu/RBx2QKDH2IfaYJD4hvm2bvK
+<http://webprotege.stanford.edu/RBx2QKDH2IfaYJD4hvm2bvK> rdf:type owl:DatatypeProperty ;
+                                                         rdfs:subPropertyOf owl:topDataProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD> ;
+                                                         rdfs:range xsd:integer ;
+                                                         rdfs:label "yasSiniri"@tr .
+
+
+###  http://webprotege.stanford.edu/RCStwUOZiAI4sID2mXNJlF7
+<http://webprotege.stanford.edu/RCStwUOZiAI4sID2mXNJlF7> rdf:type owl:DatatypeProperty ;
+                                                         rdfs:subPropertyOf owl:topDataProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         rdfs:range xsd:string ;
+                                                         rdfs:label "tarihce"@tr .
+
+
+###  http://webprotege.stanford.edu/RCXAUPFCvxNf1iS0XWi7I1q
+<http://webprotege.stanford.edu/RCXAUPFCvxNf1iS0XWi7I1q> rdf:type owl:DatatypeProperty ;
+                                                         rdfs:subPropertyOf owl:topDataProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1> ;
+                                                         rdfs:range xsd:float ;
+                                                         rdfs:label "calisanMaasi"@tr .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG
+<http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG> rdf:type owl:Class ;
+                                                         rdfs:label "mekan"@tr .
+
+
+###  http://webprotege.stanford.edu/R8AE9mb674N0Cyihn7kXjQ8
+<http://webprotege.stanford.edu/R8AE9mb674N0Cyihn7kXjQ8> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD> ;
+                                                         rdfs:label "KartOyunu"@tr .
+
+
+###  http://webprotege.stanford.edu/R8EbxrzfHpZr7JmHyZJySG5
+<http://webprotege.stanford.edu/R8EbxrzfHpZr7JmHyZJySG5> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg> ;
+                                                         rdfs:label "GuvenlikCihazi"@tr .
+
+
+###  http://webprotege.stanford.edu/R8WRMBepFZPQ1i3qvsGhpUf
+<http://webprotege.stanford.edu/R8WRMBepFZPQ1i3qvsGhpUf> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg> ;
+                                                         rdfs:label "OyunAleti"@tr .
+
+
+###  http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM
+<http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM> rdf:type owl:Class ;
+                                                         rdfs:label "CografiKonum"@tr .
+
+
+###  http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg
+<http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg> rdf:type owl:Class ;
+                                                         rdfs:label "ekipman"@tr .
+
+
+###  http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh
+<http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG> ;
+                                                         rdfs:label "TarihiMekan"@tr .
+
+
+###  http://webprotege.stanford.edu/RBZp9Qj1K8GZ9RIVQqiEM5f
+<http://webprotege.stanford.edu/RBZp9Qj1K8GZ9RIVQqiEM5f> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG> ;
+                                                         rdfs:label "ModernMekan"@tr .
+
+
+###  http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD
+<http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD> rdf:type owl:Class ;
+                                                         rdfs:label "oyun"@tr .
+
+
+###  http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u
+<http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM> ;
+                                                         rdfs:label "Kıta"@tr .
+
+
+###  http://webprotege.stanford.edu/RCefhWPpT5G0pOUAYsbI2uq
+<http://webprotege.stanford.edu/RCefhWPpT5G0pOUAYsbI2uq> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM> ;
+                                                         rdfs:label "Sehir"@tr .
+
+
+###  http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1
+<http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG> ;
+                                                         rdfs:label "Calisan"@tr .
+
+
+###  http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH
+<http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG> ;
+                                                         rdfs:label "Musteri"@tr .
+
+
+###  http://webprotege.stanford.edu/RT3xZa8VBPWDYvdMVI6R35
+<http://webprotege.stanford.edu/RT3xZa8VBPWDYvdMVI6R35> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD> ;
+                                                        rdfs:label "MasaOyunu"@tr .
+
+
+###  http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S
+<http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM> ;
+                                                        rdfs:label "Ulke"@tr .
+
+
+###  http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG
+<http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG> rdf:type owl:Class ;
+                                                        rdfs:label "kişi"@tr .
+
+
+###  http://webprotege.stanford.edu/RphVboMdcuUYOCNOmkXF7q
+<http://webprotege.stanford.edu/RphVboMdcuUYOCNOmkXF7q> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD> ;
+                                                        rdfs:label "MakineOyunu"@tr .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://webprotege.stanford.edu/R7afJDg56Ym9chaCIjtRvRj
+<http://webprotege.stanford.edu/R7afJDg56Ym9chaCIjtRvRj> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         rdfs:label "CasinoDuLiban"@tr .
+
+
+###  http://webprotege.stanford.edu/R7fWm04wlgginON30NrFm6p
+<http://webprotege.stanford.edu/R7fWm04wlgginON30NrFm6p> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         <http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6> <http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr> ;
+                                                         rdfs:label "Bellagio"@tr .
+
+
+###  http://webprotege.stanford.edu/R7hCJkdMT3RzCd8WP38ktEU
+<http://webprotege.stanford.edu/R7hCJkdMT3RzCd8WP38ktEU> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         rdfs:label "CasinoCentral"@tr .
+
+
+###  http://webprotege.stanford.edu/R8UYSxt9MZI3Oe92Ukmz3rh
+<http://webprotege.stanford.edu/R8UYSxt9MZI3Oe92Ukmz3rh> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         rdfs:label "CasinoBadenBaden"@tr .
+
+
+###  http://webprotege.stanford.edu/R8Vac9fvecBBSgoYHEsi0Oz
+<http://webprotege.stanford.edu/R8Vac9fvecBBSgoYHEsi0Oz> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         rdfs:label "MarinaBaySands"@tr .
+
+
+###  http://webprotege.stanford.edu/R8iroXF9WAlSwni0OSXsmAT
+<http://webprotege.stanford.edu/R8iroXF9WAlSwni0OSXsmAT> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u> ;
+                                                         rdfs:label "GuneyAmerika"@tr .
+
+
+###  http://webprotege.stanford.edu/R8jhPUuM6SlEdeIouD1yebK
+<http://webprotege.stanford.edu/R8jhPUuM6SlEdeIouD1yebK> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         <http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6> <http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB> ;
+                                                         rdfs:label "TheVenetianMacao"@tr .
+
+
+###  http://webprotege.stanford.edu/R8wU3MMIRSmpsAKSTsAHrrJ
+<http://webprotege.stanford.edu/R8wU3MMIRSmpsAKSTsAHrrJ> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u> ;
+                                                         rdfs:label "OrtaDogu"@tr .
+
+
+###  http://webprotege.stanford.edu/R90gFAyW6kL5Uw9T6yIBQax
+<http://webprotege.stanford.edu/R90gFAyW6kL5Uw9T6yIBQax> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         rdfs:label "SunMonticello"@tr .
+
+
+###  http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr
+<http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S> ;
+                                                         rdfs:label "ABD"@tr .
+
+
+###  http://webprotege.stanford.edu/RBHRWzqj9KmkJVS7gLjjDqO
+<http://webprotege.stanford.edu/RBHRWzqj9KmkJVS7gLjjDqO> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u> ;
+                                                         rdfs:label "Avrupa"@tr .
+
+
+###  http://webprotege.stanford.edu/RBWX1mxRZLtp0pIgpFJtlTd
+<http://webprotege.stanford.edu/RBWX1mxRZLtp0pIgpFJtlTd> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         rdfs:label "GoldenNugget"@tr .
+
+
+###  http://webprotege.stanford.edu/RBX0v5HGv4wf10tg7TfVOy7
+<http://webprotege.stanford.edu/RBX0v5HGv4wf10tg7TfVOy7> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         rdfs:label "CasinoDeSpa"@tr .
+
+
+###  http://webprotege.stanford.edu/RBsp9QLGIhOo1PmIGJTJeRu
+<http://webprotege.stanford.edu/RBsp9QLGIhOo1PmIGJTJeRu> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                         rdfs:label "KurhausOfWiesbaden"@tr .
+
+
+###  http://webprotege.stanford.edu/RCF82QYo5eY615DjEzN5tkP
+<http://webprotege.stanford.edu/RCF82QYo5eY615DjEzN5tkP> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u> ;
+                                                         rdfs:label "Asya"@tr .
+
+
+###  http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB
+<http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM> ;
+                                                         rdfs:label "Çin"@tr .
+
+
+###  http://webprotege.stanford.edu/RTjpjOTLvajGSutmABj02W
+<http://webprotege.stanford.edu/RTjpjOTLvajGSutmABj02W> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                        rdfs:label "CasinoDeMonteCarlo"@tr .
+
+
+###  http://webprotege.stanford.edu/RWazfu6V8BNg2r13cjeKWY
+<http://webprotege.stanford.edu/RWazfu6V8BNg2r13cjeKWY> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                        <http://webprotege.stanford.edu/RFN3tRgr0jUfER1a0Tjxsp> "Italya"^^xsd:string ;
+                                                        rdfs:label "CasinoDiVenezia"@tr .
+
+
+###  http://webprotege.stanford.edu/RWq7DO2yjN62WQpswvuXuV
+<http://webprotege.stanford.edu/RWq7DO2yjN62WQpswvuXuV> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S> ;
+                                                        rdfs:label "Arjantin"@tr .
+
+
+###  http://webprotege.stanford.edu/RjCqWwx3URFPGKkSfCULFR
+<http://webprotege.stanford.edu/RjCqWwx3URFPGKkSfCULFR> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S> ;
+                                                        rdfs:label "Italya"@tr .
+
+
+###  http://webprotege.stanford.edu/Rm1Vx0eFlVzEWnEtXe87p1
+<http://webprotege.stanford.edu/Rm1Vx0eFlVzEWnEtXe87p1> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S> ;
+                                                        rdfs:label "Lübnan"@tr .
+
+
+###  http://webprotege.stanford.edu/RncSwbroA3aMW0OJCduJzP
+<http://webprotege.stanford.edu/RncSwbroA3aMW0OJCduJzP> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u> ;
+                                                        rdfs:label "KuzeyAmerika"@tr .
+
+
+###  http://webprotege.stanford.edu/RoROPGBcYDRobNCJ9rIWLm
+<http://webprotege.stanford.edu/RoROPGBcYDRobNCJ9rIWLm> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh> ;
+                                                        rdfs:label "Crockfords"@tr .
+
+
+###  Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi

@@ -1,0 +1,525 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="urn:webprotege:ontology:1b3532cc-a3b5-429f-a818-1f6af0be4273#"
+     xml:base="urn:webprotege:ontology:1b3532cc-a3b5-429f-a818-1f6af0be4273"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:webprotege="http://webprotege.stanford.edu/">
+    <owl:Ontology rdf:about="urn:webprotege:ontology:1b3532cc-a3b5-429f-a818-1f6af0be4273"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/RFN3tRgr0jUfER1a0Tjxsp -->
+
+    <owl:AnnotationProperty rdf:about="http://webprotege.stanford.edu/RFN3tRgr0jUfER1a0Tjxsp">
+        <rdfs:label xml:lang="tr">yerAlir</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8PEF56eeeteJGWl2BOApK3 -->
+
+    <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/R8PEF56eeeteJGWl2BOApK3">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+        <rdfs:label xml:lang="tr">oynar</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBTlNr79mmUBtqf5dfJLnsR -->
+
+    <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RBTlNr79mmUBtqf5dfJLnsR">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+        <rdfs:label xml:lang="tr">bulunur</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6 -->
+
+    <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RRGzw6nXwNcr3wKDCOB9e6">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+        <rdfs:label xml:lang="tr">yerAlir</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/R7SHE7jUXTcPDvG1OcbvMAH -->
+
+    <owl:DatatypeProperty rdf:about="http://webprotege.stanford.edu/R7SHE7jUXTcPDvG1OcbvMAH">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="tr">kapasite</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R9lfP0cfosmkNgfMak9Db4k -->
+
+    <owl:DatatypeProperty rdf:about="http://webprotege.stanford.edu/R9lfP0cfosmkNgfMak9Db4k">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="tr">kurulusYili</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBx2QKDH2IfaYJD4hvm2bvK -->
+
+    <owl:DatatypeProperty rdf:about="http://webprotege.stanford.edu/RBx2QKDH2IfaYJD4hvm2bvK">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="tr">yasSiniri</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCStwUOZiAI4sID2mXNJlF7 -->
+
+    <owl:DatatypeProperty rdf:about="http://webprotege.stanford.edu/RCStwUOZiAI4sID2mXNJlF7">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="tr">tarihce</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCXAUPFCvxNf1iS0XWi7I1q -->
+
+    <owl:DatatypeProperty rdf:about="http://webprotege.stanford.edu/RCXAUPFCvxNf1iS0XWi7I1q">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:label xml:lang="tr">calisanMaasi</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG">
+        <rdfs:label xml:lang="tr">mekan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8AE9mb674N0Cyihn7kXjQ8 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R8AE9mb674N0Cyihn7kXjQ8">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+        <rdfs:label xml:lang="tr">KartOyunu</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8EbxrzfHpZr7JmHyZJySG5 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R8EbxrzfHpZr7JmHyZJySG5">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg"/>
+        <rdfs:label xml:lang="tr">GuvenlikCihazi</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8WRMBepFZPQ1i3qvsGhpUf -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R8WRMBepFZPQ1i3qvsGhpUf">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg"/>
+        <rdfs:label xml:lang="tr">OyunAleti</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM">
+        <rdfs:label xml:lang="tr">CografiKonum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R9NvAp3EQUv2vzEqwDrLjOg">
+        <rdfs:label xml:lang="tr">ekipman</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+        <rdfs:label xml:lang="tr">TarihiMekan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBZp9Qj1K8GZ9RIVQqiEM5f -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RBZp9Qj1K8GZ9RIVQqiEM5f">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R7WFg0FbUPyz0bvuBMyDmBG"/>
+        <rdfs:label xml:lang="tr">ModernMekan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD">
+        <rdfs:label xml:lang="tr">oyun</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+        <rdfs:label xml:lang="tr">Kıta</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCefhWPpT5G0pOUAYsbI2uq -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RCefhWPpT5G0pOUAYsbI2uq">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+        <rdfs:label xml:lang="tr">Sehir</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RDAFOukxe5xTjdXQBAw4Za1">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG"/>
+        <rdfs:label xml:lang="tr">Calisan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RDQwIt4HvhEzNmb9WpoyXUH">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG"/>
+        <rdfs:label xml:lang="tr">Musteri</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RT3xZa8VBPWDYvdMVI6R35 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RT3xZa8VBPWDYvdMVI6R35">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+        <rdfs:label xml:lang="tr">MasaOyunu</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+        <rdfs:label xml:lang="tr">Ulke</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RcXkRdWuw6JVgroUqDAVJG">
+        <rdfs:label xml:lang="tr">kişi</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RphVboMdcuUYOCNOmkXF7q -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RphVboMdcuUYOCNOmkXF7q">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RC1vsIJavWeHFka36gt1JOD"/>
+        <rdfs:label xml:lang="tr">MakineOyunu</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/R7afJDg56Ym9chaCIjtRvRj -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R7afJDg56Ym9chaCIjtRvRj">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">CasinoDuLiban</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R7fWm04wlgginON30NrFm6p -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R7fWm04wlgginON30NrFm6p">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <webprotege:RRGzw6nXwNcr3wKDCOB9e6 rdf:resource="http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr"/>
+        <rdfs:label xml:lang="tr">Bellagio</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R7hCJkdMT3RzCd8WP38ktEU -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R7hCJkdMT3RzCd8WP38ktEU">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">CasinoCentral</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8UYSxt9MZI3Oe92Ukmz3rh -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R8UYSxt9MZI3Oe92Ukmz3rh">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">CasinoBadenBaden</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8Vac9fvecBBSgoYHEsi0Oz -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R8Vac9fvecBBSgoYHEsi0Oz">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">MarinaBaySands</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8iroXF9WAlSwni0OSXsmAT -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R8iroXF9WAlSwni0OSXsmAT">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <rdfs:label xml:lang="tr">GuneyAmerika</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8jhPUuM6SlEdeIouD1yebK -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R8jhPUuM6SlEdeIouD1yebK">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <webprotege:RRGzw6nXwNcr3wKDCOB9e6 rdf:resource="http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB"/>
+        <rdfs:label xml:lang="tr">TheVenetianMacao</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8wU3MMIRSmpsAKSTsAHrrJ -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R8wU3MMIRSmpsAKSTsAHrrJ">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <rdfs:label xml:lang="tr">OrtaDogu</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R90gFAyW6kL5Uw9T6yIBQax -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R90gFAyW6kL5Uw9T6yIBQax">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">SunMonticello</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R98r7gDeopl0txYfHk0zTJr">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+        <rdfs:label xml:lang="tr">ABD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBHRWzqj9KmkJVS7gLjjDqO -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RBHRWzqj9KmkJVS7gLjjDqO">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <rdfs:label xml:lang="tr">Avrupa</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBWX1mxRZLtp0pIgpFJtlTd -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RBWX1mxRZLtp0pIgpFJtlTd">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">GoldenNugget</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBX0v5HGv4wf10tg7TfVOy7 -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RBX0v5HGv4wf10tg7TfVOy7">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">CasinoDeSpa</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBsp9QLGIhOo1PmIGJTJeRu -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RBsp9QLGIhOo1PmIGJTJeRu">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">KurhausOfWiesbaden</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCF82QYo5eY615DjEzN5tkP -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RCF82QYo5eY615DjEzN5tkP">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <rdfs:label xml:lang="tr">Asya</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RCmw5msRTlFP1pNX5ciqrcB">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R9B02cvuEnlgoP2oiEVEcZM"/>
+        <rdfs:label xml:lang="tr">Çin</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RTjpjOTLvajGSutmABj02W -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RTjpjOTLvajGSutmABj02W">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">CasinoDeMonteCarlo</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RWazfu6V8BNg2r13cjeKWY -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RWazfu6V8BNg2r13cjeKWY">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <webprotege:RFN3tRgr0jUfER1a0Tjxsp rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Italya</webprotege:RFN3tRgr0jUfER1a0Tjxsp>
+        <rdfs:label xml:lang="tr">CasinoDiVenezia</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RWq7DO2yjN62WQpswvuXuV -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RWq7DO2yjN62WQpswvuXuV">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+        <rdfs:label xml:lang="tr">Arjantin</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RjCqWwx3URFPGKkSfCULFR -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RjCqWwx3URFPGKkSfCULFR">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+        <rdfs:label xml:lang="tr">Italya</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/Rm1Vx0eFlVzEWnEtXe87p1 -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/Rm1Vx0eFlVzEWnEtXe87p1">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RXKlgNFXQ73CbTrMkovx2S"/>
+        <rdfs:label xml:lang="tr">Lübnan</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RncSwbroA3aMW0OJCduJzP -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RncSwbroA3aMW0OJCduJzP">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCJHYp3Y0NuYyXYJiNwTN1u"/>
+        <rdfs:label xml:lang="tr">KuzeyAmerika</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RoROPGBcYDRobNCJ9rIWLm -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RoROPGBcYDRobNCJ9rIWLm">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RB51t6ehzEjsgEJ9Ipnm2wh"/>
+        <rdfs:label xml:lang="tr">Crockfords</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+
