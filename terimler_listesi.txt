@@ -1,0 +1,42 @@
+CASINO ALAN ONTOLOJİSİ - TEMEL KAVRAMLAR VE TERİMLER LİSTESİ
+
+1. TEMEL SINIFLAR (Classes)
+---------------------------
+- Casino (Kumarhane)
+  * HistoricalCasino (Tarihi Kumarhane)
+  * ModernCasino (Modern Kumarhane)
+
+- Person (Kişi)
+  * Player / Customer (Oyuncu / Müşteri)
+  * Employee (Çalışan)
+    - Dealer (Krupiye)
+    - Pit Boss (Oyun Yöneticisi)
+    - Cashier (Kasiyer)
+
+- Game (Oyun)
+  * TableGame (Masa Oyunu)
+    - Poker
+    - Blackjack
+    - Roulette (Rulet)
+  * MachineGame (Makine Oyunu)
+    - SlotMachine (Slot Makinesi)
+
+- Location (Konum / Mekan)
+  * GamingFloor (Ana Oyun Salonu)
+  * CashDesk (Kasa Bölümü)
+  * VIPRoom (VIP Oyun Odası)
+
+- Equipment (Ekipman)
+  * Card (Oyun Kartı)
+  * Chip (Oyun Çipi)
+  * Dice (Zar)
+  * RouletteWheel (Rulet Çarkı)
+
+
+2. İLİŞKİLER (Object Properties)
+---------------------------
+- plays (oynar): Bir oyuncunun belirli bir oyunu oynaması durumu. (Domain: Player, Range: Game)
+- isLocatedIn (konumlanır): Bir oyunun, ekipmanın veya kişinin kumarhane içinde bulunduğu alan. (Range: Location)
+- worksAt (çalışır): Bir çalışanın görev yaptığı mekan veya departman. (Domain: Employee, Range: Location/Casino)
+- uses (kullanır): Belirli bir oyunda veya eylemde kullanılan materyaller. (Domain: Game/Person, Range: Equipment)
+- hasGame (oyun barındırır): Kumarhanenin bünyesinde sunduğu oyun türleri. (Domain: Casino, Range: Game)
